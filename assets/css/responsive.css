@@ -1,0 +1,245 @@
+@media screen and (max-width:1399px) {
+    .coffee-shop-section .coffee-content {
+        bottom: 8px;
+        min-height: 220px;
+    }
+}
+
+
+
+@media screen and (max-width:1199px) {
+    html {
+        font-size: 15px;
+    }
+
+    .menu-wrapper ul {
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .menu-wrapper {
+        display: block;
+        position: fixed;
+        background-color: #000;
+        left: 0;
+        top: 0;
+        height: 100%;
+        width: 100%;
+        padding: 50px;
+        box-shadow: rgb(159 159 159 / 60%) 0px 7px 29px 0px;
+        transform: translateX(-100%);
+        transition: all 0.3s linear;
+    }
+
+    .menuToggle .menu-wrapper {
+        transform: translateX(0%);
+    }
+
+    .close-menu {
+        display: block;
+    }
+
+    .hamburger-menu {
+        display: block;
+    }
+
+    .coffee-cards-btn {
+        padding: 10px 6px;
+        font-size: 0.9rem;
+    }
+}
+
+@media(max-width:991px) {
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .after_banner_content h5 a {
+        font-size: 1.1rem;
+    }
+
+    .home-banner {
+        height: 30.625rem;
+    }
+
+    .banner-section {
+        height: 35rem;
+        border-radius: 0 0 50px 50px;
+    }
+
+    .after_banner_content {
+        padding: 30px 0;
+    }
+
+    .after_banner_content p {
+        font-size: 1rem;
+    }
+    .coffee_cards_text {
+        padding: 20px 0;
+    }
+    .coffee-cards-btn {
+        font-size: 1rem;
+    }
+}
+
+@media(max-width:768px) {
+    .after_banner_img {
+        height: 18.75rem;
+    }
+}
+
+@media(max-width:767px) {
+
+    html {
+        font-size: 14px;
+    }
+
+    .after_banner_content {
+        padding: 25px 0;
+    }
+
+    .pt-10 {
+        padding-top: 3.25rem;
+    }
+
+    .coffee-content p {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .coffee-shop-section .coffee-content {
+        bottom: 25px;
+        min-height: 200px;
+        justify-content: flex-start;
+    }
+
+    .hero-text {
+        margin-top: 30px;
+    }
+
+    .banner-section {
+        height: 30rem;
+    }
+    .newsletter-wrap input {
+        width: 70%;
+    }
+    .py-7 {
+        padding: 2.375rem 0;
+    }
+    .contact_inquiry_content .after_banner_content {
+        padding: 40px 10px 0 10px;
+    }
+}
+
+
+@media(max-width:575px) {
+    html {
+        font-size: 13px;
+    }
+
+    .hero-text h1 {
+        font-size: 1.8rem;
+    }
+
+    .hero-text h4 {
+        font-size: 1.4rem;
+    }
+
+    .after_banner_img {
+        height: 15.75rem;
+    }
+
+    .section-heading {
+        font-size: 1.7rem;
+    }
+
+    .coffee-shop-section .coffee-content {
+        bottom: 20px;
+    }
+
+    .deck {
+        height: 21.75rem;
+    }
+
+    .discover-shop-section .coffee-content {
+        bottom: 60px;
+    }
+
+    .newsletter-btn {
+        padding: 7px 15px;
+    }
+
+    .footer_logo {
+        width: 15.75rem;
+    }
+
+    .coffee-shop-cards {
+        height: 19.875rem;
+    }
+
+      .py-7 {
+        padding: 3.375rem 0;
+    }
+    .newsletter-wrap input {
+        width: 80%;
+    }
+    .banner-title h1 {
+        font-size: 2rem;
+    }
+    .our_mission .after_banner_content {
+        padding: 40px 0;
+    }
+    .about_explore_sec .after_banner_content {
+        padding: 30px 10px;
+    }
+}
+
+@media(max-width:480px) {
+    .logo-wrapper a {
+        width: 13.75rem;
+    }
+
+    .deck {
+        height: 18.75rem;
+    }
+
+    .hero-text {
+        margin-top: 50px;
+        padding: 10px;
+    }
+
+    .coffee-feature-list li p,
+    .coffee_cards_text p {
+        font-size: 1rem;
+    }
+
+    .coffee-cards-btn {
+        padding: 7px;
+        font-size: 1rem;
+        letter-spacing: 0;
+    }
+
+    .lesgo {
+        height: 15px;
+        width: 15px;
+        margin-left: 5px;
+    }
+    .newsletter-btn .letter-img, .msg-img {
+        height: 20px;
+        width: 20px;
+    }
+    .about_featured_list .coffee-feature-list li p {
+        font-size: 1.1rem;
+    }
+    .coffee_loc_img, .coffee_phone_img, .coffee_price_img, .tick {
+        margin-right: 7px;
+    }
+    .hero-text h1 {
+        font-size: 1.6rem;
+        font-weight: 700;
+    }
+    .hero-text h4 {
+        font-size: 1.2rem;
+    }
+}

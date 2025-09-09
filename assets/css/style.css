@@ -1,0 +1,1323 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Global CSS Start */
+html {
+    font-size: 16px;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Raleway", serif;
+    padding: 0;
+    margin: 0;
+    word-break: break-word;
+    background-color: #000;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Josefin Sans", serif;
+    margin: 0;
+    line-height: 1;
+    color: #fff;
+}
+
+p {
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+    font-family: "Raleway", serif;
+    letter-spacing: 0.5px;
+    color: #fff;
+}
+
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul li {
+    line-height: 1.2;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    font-family: "Raleway", serif;
+    letter-spacing: 0.5px;
+}
+
+button,
+textarea,
+input {
+    font-family: "Raleway", serif;
+}
+
+input {
+    font-family: "Raleway", serif;
+}
+
+img {
+    max-width: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.container {
+    width: 100%;
+    max-width: 1370px;
+    margin: 0 auto;
+    padding: 0 15px;
+    height: 100%;
+}
+
+
+.py-7 {
+    padding: 4.375rem 0;
+}
+
+.pt-7 {
+    padding-top: 4.375rem;
+}
+
+.pb-7 {
+    padding-bottom: 4.375rem;
+}
+
+.py-10 {
+    padding: 6.25rem 0;
+}
+
+.pb-10 {
+    padding-bottom: 6.25rem;
+}
+
+.pt-10 {
+    padding-top: 6.25rem;
+}
+
+.inline-flex {
+    display: inline-flex;
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.m-0-auto {
+    margin: 0 auto
+}
+
+.bg-center {
+    background-position: center;
+}
+
+.bg-cover {
+    background-size: cover;
+}
+
+.bg-contain {
+    background-size: contain;
+}
+
+.bg-no-repeat {
+    background-repeat: no-repeat;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.h-100 {
+    height: 100%;
+}
+
+.align-end {
+    align-items: flex-end;
+}
+
+.bg-0-0 {
+    background-position: 0% 0%;
+}
+
+/* Global CSS End */
+
+/* Section Heading CSS Start */
+.section-heading {
+    color: #ffffff;
+    font-size: 2rem;
+    line-height: 1.3;
+}
+
+span.brown {
+    color: #FF5722;
+    display: inline-block;
+}
+
+.coffee_price span.brown {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.butn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FF5722;
+    color: #000;
+    letter-spacing: 0.5px;
+    transition: 0.3s all ease-in-out;
+}
+.butn:hover{
+    transform: translateX(2px);
+    box-shadow: #fff 0px 3px 8px;
+}
+
+/* Section Heading CSS End */
+
+
+/* Header CSS Start */
+.sticky-navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    margin: 0 auto;
+    z-index: 9999;
+    transition: all 0.3s ease-in-out;
+}
+
+.fixed-header {
+    background-color: #40342f;
+}
+
+.top-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px;
+}
+
+.logo-wrapper {
+    text-align: center;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.logo-wrapper a {
+    background-image: url(../images/logo.svg);
+    background-position: left;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 4.75rem;
+    width: 18.75rem;
+    color: #fff;
+}
+
+.hamburger-menu {
+    display: none;
+    width: 3rem;
+    height: 3rem;
+    text-align: right;
+    cursor: pointer;
+    margin: auto 0;
+    background-image: url("../images/menu.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.menu-wrapper {
+    display: flex;
+}
+
+.menu-wrapper ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-wrapper ul li a {
+    padding: 0.5rem;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+    line-height: normal;
+    position: relative;
+    color: #fff;
+    letter-spacing: 1px;
+    font-family: "Raleway", serif;
+}
+
+.menu-wrapper ul li a::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    transform: scaleX(0);
+    border-radius: 5px;
+    height: 1.5px;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #fff;
+    transform-origin: center;
+    transition: all 0.3s ease-out;
+}
+
+.menu-wrapper ul li a.active::after {
+    transform: scaleX(0.9);
+    background: #fff;
+    transform-origin: center;
+}
+
+.menu-wrapper ul li a:hover::after {
+    transform: scaleX(0.9);
+}
+
+.close-menu {
+    display: none;
+    background-image: url(../images/close.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* Header CSS End */
+
+
+
+/* Banner Section CSS Start */
+.home-banner {
+    position: relative;
+    overflow: hidden;
+    height: 43.625rem;
+    width: 100%;
+
+}
+
+.vd_naive {
+    position: relative;
+}
+
+.vd_naive::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+    opacity: 0.7;
+}
+
+.home-banner .background-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    height: 700px;
+    width: 100%;
+    object-fit: cover;
+    -o-object-position: center;
+    object-position: center;
+    max-width: 100%;
+    width: 100%;
+    margin: 0;
+    line-height: 1;
+    border: none;
+    height: 100%;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.3);
+    background-blend-mode: multiply;
+    overflow: hidden;
+}
+
+.hero-text h4 {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+.hero-text h1 {
+    font-size: 2.125rem;
+    color: #fff;
+    max-width: 62.5rem;
+    margin: 0 auto;
+    line-height: 1.2;
+}
+
+/* Banner Section  CSS End */
+
+/* After Banner Text Image Section CSS Start */
+.after_banner_content {
+    padding: 100px 50px;
+}
+
+.after_banner_content h2 {
+    margin-bottom: 20px;
+}
+
+.after_banner_content p {
+    font-size: 1.0625rem;
+    color: #fff;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+.after_banner_content p:last-child {
+    margin-bottom: 0;
+}
+
+.after_banner_content h5 a {
+    color: #FF5722;
+}
+
+.after_banner_content span.brown {
+    display: inline;
+}
+
+.after_banner_img {
+    height: 100%;
+    width: 100%;
+}
+
+.after_banner_img_inner {
+    height: 100%;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 0 15px;
+}
+
+/* After Banner Text Image Section CSS End */
+
+.street_img {
+    height: 30px;
+    width: 30px;
+    display: inline-block;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    margin-right: 10px;
+}
+
+
+/* Coffee Shop Cards CSS Start*/
+.coffee-shop-section h2 img {
+    height: 30px;
+    width: 30px;
+    object-fit: cover;
+}
+
+.coffee-shop-cards {
+    height: 21.875rem;
+    padding: 20px;
+    border-radius: 0 15px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.coffee-content h3 {
+    font-size: 1.2rem;
+    line-height: 1.2;
+    max-width: 160px;
+    margin: 0 auto;
+    text-align: center;
+    color: #FFf;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.coffee-content {
+    position: absolute;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(150px);
+    transition: 0.5s all ease-in-out;
+    background-color: rgba(0 0 0/70%);
+    background-blend-mode: multiply;
+    padding: 20px 15px 50px 15px;
+    bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    width: 100%;
+}
+
+.coffee-shop-cards:hover .coffee-content {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0px);
+    bottom: 0;
+    top: 0;
+    height: 100%;
+}
+
+.button-coffee {
+    border-radius: 25px;
+    padding: 15px;
+    width: auto;
+}
+
+.button-coffee:hover {
+    transform: translateY(-3px);
+}
+
+.coffee-content p {
+    color: #fff;
+    font-size: 1rem;
+}
+
+.shop-bottom-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.shop-bottom-btn i {
+    color: #fff;
+    margin-right: 5px;
+    vertical-align: middle;
+}
+
+/* Coffee Shop Cards CSS End*/
+
+
+/* Home Featured Cards CSS Start */
+.deck {
+    width: 100%;
+    height: 23.75rem;
+    position: relative;
+    -webkit-perspective: 1000px;
+    perspective: 62.5rem;
+    border-radius: 10px;
+
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    -webkit-transform-style: preserve-3d;
+    transform-style: preserve-3d;
+    -webkit-transition: all .5s linear;
+    transition: all .5s linear;
+    border-radius: 10px;
+    display: block;
+}
+
+.face {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 10px;
+}
+
+.back {
+    overflow: hidden;
+    z-index: -1;
+    display: block;
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+    box-sizing: border-box;
+
+    &:before {
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        background-size: 100% 100%;
+        background-color: #000;
+        -webkit-transform: rotateY(180deg);
+        -moz-transform: rotateY(180deg);
+        -ms-transform: rotateY(180deg);
+        -o-transform: rotateY(180deg);
+        transform: rotateY(180deg);
+    }
+}
+
+.front,
+.back {
+    transition: all .5s linear;
+}
+
+.front {
+    z-index: 1;
+    box-shadow: 2px 2px 13px #FF5722;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgba(0 0 0/60%);
+    background-blend-mode: multiply;
+}
+
+.back {
+    box-shadow: 0 0 0 #fff;
+}
+
+.flipped,
+.hovercard:hover {
+    -webkit-transform: rotateY(180deg);
+    transform: rotateY(180deg);
+
+    .front {
+        box-shadow: 0 0 0 #FF5722;
+    }
+
+    .back {
+        box-shadow: 5px 5px 5px #fff;
+    }
+}
+
+.bottext {
+    position: absolute;
+    color: whitesmoke;
+    width: 100%;
+    height: 100px;
+    bottom: 0;
+    border-radius: 0 0 10px 10px;
+    text-align: center;
+    padding: 10px;
+
+
+    h2 {
+        margin: 0;
+    }
+
+    h3 {
+        margin: 10px 0;
+    }
+}
+
+.rad-button {
+    border: 2px solid gray;
+    color: gray;
+    width: 90px;
+    background-color: rgba(255, 255, 255, .3);
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    position: absolute;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+    bottom: 110px;
+    -webkit-transition: all .5s linear;
+    transition: all .5s linear;
+}
+
+.rad-button:hover {
+    color: gray;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.front {
+
+    h2,
+    h3 {
+        text-align: center;
+        color: whitesmoke;
+    }
+}
+
+.back {
+    h2 {
+        margin: 0;
+        border-radius: 10px 10px 0 0;
+        padding: 10px;
+        text-align: center;
+        color: whitesmoke;
+    }
+
+    ul {
+        text-align: center;
+        list-style: none;
+        padding: 10px;
+        margin: 0;
+
+        li {
+            margin-top: 15px;
+            color: whitesmoke;
+        }
+    }
+
+    .botprice {
+        position: absolute;
+        bottom: 30px;
+        border-radius: 0 0 10px 10px;
+        text-align: center;
+        width: 100%;
+        padding: 15px;
+        color: whitesmoke;
+        text-align: center;
+
+        h3 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #FF5722;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+    }
+}
+
+.return {
+    position: absolute;
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    color: gray;
+    cursor: pointer;
+    padding: 5px;
+    bottom: 0;
+    border-radius: 0 0 10px 10px;
+    background-color: darken(whitesmoke, 10%);
+    font-size: 18px;
+
+    &:focus {
+        outline: none;
+    }
+}
+
+/* Home Featured Cards CSS End */
+
+/* Home Discover Cards Section CSS Start */
+.discover-shop-section {
+    box-shadow: #FF5722 0px 3px 8px;
+}
+
+.discover-shop-section .row {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.discover-shop-section .coffee-content {
+    width: 100%;
+    bottom: 50px;
+}
+
+.discover-shop-section .coffee-content h3 {
+    max-width: 100%;
+}
+
+.discover-shop-section .coffee-content p {
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Home Discover Cards Section CSS End */
+
+/* Newsletter CSS Start */
+.newsletter-section {
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-color: rgba(0 0 0/90%);
+    background-blend-mode: multiply;
+}
+
+.newsletter-section .row {
+    max-width: 43rem;
+    margin: 0 auto;
+}
+
+.newsletter-wrap input {
+    width: 80%;
+    background: transparent;
+    outline: none;
+    border: none;
+    border-bottom: 1px solid #fff;
+    padding: 10px;
+    color: #fff;
+}
+
+.newsletter-wrap input::placeholder {
+    color: #fff;
+    opacity: 1;
+}
+
+.newsletter-wrap input::-ms-input-placeholder {
+    color: #fff;
+}
+
+.newsletter-wrap p {
+    color: #fff;
+    font-size: 1.2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+.newsletter-wrap p span.brown {
+    display: inline;
+}
+.newsletter-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: #fff;
+}
+
+.newsletter-btn .letter-img,
+.msg-img {
+    height: 30px;
+    width: 30px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 15px;
+}
+
+.newsletter-wrap h3 {
+    line-height: 1.3;
+}
+
+/* Newsletter CSS End */
+
+
+/* Footer CSS Start */
+.footer {
+    color: #fff;
+    padding: 2rem 0;
+    text-align: center;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    box-shadow: #FF5722 0px 3px 15px;
+}
+
+.footer_logo {
+    background-image: url(../images/logo.svg);
+    background-position: left;
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 4.75rem;
+    width: 18.75rem;
+}
+
+.footer .footer-logos {
+    margin-bottom: 2.8125rem;
+}
+
+.footer .footer-logo {
+    padding-bottom: 0.9375rem;
+}
+
+.footer .footer-logo img {
+    width: 11.25rem;
+}
+
+.footer .footer-links {
+    padding-top: 1rem;
+}
+
+.footer .footer-links a {
+    padding: 0 7px;
+    font-size: 1.1rem;
+    color: #fff;
+    display: inline-block;
+    transition: 0.3s all ease-in-out;
+}
+
+
+
+.footer .footer-links ul li {
+    padding: 0 15px 5px 0;
+    font-size: 1rem;
+    display: inline-block;
+}
+
+.footer .footer-links ul li:last-child {
+    padding-right: 0;
+}
+
+.logo-bottom a {
+    color: #fff;
+    font-size: 1.875rem;
+}
+
+.footer-links a:hover {
+    color: #FF5722;
+}
+
+.footer a i {
+    font-size: 0.75rem;
+    padding-right: 0.625rem;
+}
+
+.footer .copyright .logo {
+    width: 6.875rem;
+}
+
+.footer .copyright p {
+    padding-bottom: 1.25rem;
+}
+
+.footer .copyright p:last-child {
+    padding-bottom: 0;
+}
+
+.copyright-text p {
+    color: #fff;
+}
+
+.after-footer {
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 0.9375rem 0 0.9375rem;
+    color: #000;
+    font-size: 0.9375rem;
+}
+
+.after-footer p {
+    margin-bottom: 0;
+    color: #fff;
+    font-size: 0.9375rem;
+}
+
+.after-footer .before-footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.ssl-certi-inner {
+    height: 3rem;
+    width: 15.75rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: inline-block;
+}
+
+.after-footer .col-12 {
+    align-items: center;
+    color: #000;
+    font-size: 0.9375rem;
+}
+
+.after-footer .col-12 a {
+    color: #000
+}
+
+.after-footer .col-12 a:hover {
+    color: #afbff9;
+}
+.follow_heading {
+    font-size: 1.6rem;
+}
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.social-links a {
+    background-color: #FF5722;
+    color: #fff;
+    margin: 0 5px;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.4s all ease-in-out;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+}
+
+.social-links a i {
+    font-size: 1.25rem;
+    padding-right: 0.4375rem;
+    padding-left: 0.4375rem;
+}
+
+.disclaimer_txt {
+    border-top: 1px solid #FF5722;
+    border-bottom: 1px solid #FF5722;
+}
+
+.disclaimer_txt p {
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+.disclaimer_txt h3 {
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #FF5722;
+}
+
+/* Footer CSS End */
+
+/* Coffee Pages Banner CSS Start */
+.banner-section {
+    height: 40rem;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    background-attachment: fixed;
+    background-size: cover;
+    border-radius: 0 0 100px 100px;
+}
+
+.banner-section::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 70%);
+}
+
+.banner-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.banner-title h1 {
+    color: #fff;
+    font-size: 3rem;
+    text-align: center;
+    line-height: normal;
+    z-index: 10;
+    margin-bottom: 10px;
+}
+
+/* Coffee Pages Banner CSS End*/
+
+/* Coffee Shop Cards CSS Start */
+.coffee_cards {
+    height: 100%;
+    box-shadow: #FF5722 0px 5px 10px;
+    padding: 20px 15px;
+}
+
+.coffee_cards .row {
+    height: 100%;
+}
+
+.coffee_cards_image {
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 12.5rem;
+    width: 100%;
+}
+
+.coffee_loc_img,
+.coffee_phone_img,
+.coffee_price_img,
+.tick {
+    height: 20px;
+    width: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-right: 15px;
+    min-width: 20px;
+}
+
+.coffee_cards_text p {
+    color: #fff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.coffee-feature-list li p {
+    font-size: 0.9rem;
+    color: #fff;
+}
+
+
+.coffee_cards_text h3 {
+    color: #FF5722;
+    margin-bottom: 15px;
+}
+
+span.price {
+    color: #FF5722;
+    font-weight: 600;
+}
+
+.decription {
+    margin-bottom: 0 !important;
+}
+
+.coffee-cards-btn {
+    padding: 10px 15px;
+    margin-top: 10px;
+    color: #fff;
+    font-size: 1.1rem;
+    transition: 0.3s all ease-in-out;
+    font-weight: 500;
+}
+
+.lesgo {
+    height: 20px;
+    width: 20px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left: 10px;
+}
+
+/* Coffee Shop Cards CSS End */
+
+/* About Us Page CSS Start */
+.about_featured_list {
+    max-width: 62.5rem;
+    margin: 20px auto;
+}
+
+.about_featured_list p {
+    font-size: 1.2rem;
+}
+
+.what_makes,
+.about_explore_sec {
+    background-color: rgba(0 0 0/80%);
+    background-blend-mode: multiply;
+}
+
+.about_featured_list .coffee-feature-list li p {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.what_makes_wrap>p {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.our_mission .about_featured_list .coffee-feature-list li p {
+    font-size: 1rem;
+}
+
+.our_mission .after_banner_content {
+    padding: 40px;
+}
+
+.our_mission .tick {
+    height: 30px;
+    width: 30px;
+    min-width: 30px;
+}
+
+.about_explore_wrap {
+    max-width: 68.75rem;
+    margin: 0 auto;
+}
+
+.about_section_pages_cards {
+    padding: 60px 30px;
+    border: 1px solid #fff;
+}
+
+.about_section_pages_cards h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.about_section_pages_cards p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.about_section_pages_cards {
+    background-color: rgba(0 0 0/70%);
+    background-blend-mode: multiply;
+}
+
+.about_explore_sec {
+    background-color: rgba(0 0 0/90%);
+    background-blend-mode: multiply;
+}
+
+.about_explore_sec .after_banner_content {
+    padding: 60px 30px;
+}
+
+.what_makes_wrap {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+p a {
+    color: #FF5722;
+}
+
+.what_makes_wrap p {
+    margin-bottom: 10px;
+}
+
+/* About Us Page CSS End */
+
+/* Contact Page CSS Start */
+.contact_inquiry_content .tick {
+    margin-top: 7px;
+}
+
+.contact_inquiry_content .after_banner_content {
+    padding: 40px 20px;
+}
+
+.what_makes_wrap span.brown {
+    display: inline;
+}
+.cofe {
+    height: 30px;
+    width: 30px;
+}
+/* Contact Page CSS End */
+
+
+
+/* Footer Pages CSS Start*/
+.footer-pages-wrap {
+    max-width: 81.25rem;
+    margin: 0 auto;
+    padding: 3.125rem 1.875rem;
+    border-radius: 20px;
+    background: #fff;
+    margin-top: -80px;
+    position: relative;
+}
+
+.footer-pages-content-grp {
+    margin-bottom: 1.875rem;
+    border-radius: 0.625rem;
+}
+
+.footer-pages-content-grp:last-child {
+    margin-bottom: 0px;
+}
+
+.footer-pages-content-grp h3 {
+    font-size: 1.5625rem;
+    margin-bottom: 0.9375rem;
+    color: #FF5722;
+    line-height: 1.4;
+}
+
+.footer-pages-content-grp h5 {
+    color: #353535;
+    line-height: 1.4;
+}
+
+.footer-pages-content-grp strong {
+    font-size: 1.125rem;
+}
+
+.footer-pages-content-grp p {
+    font-size: 1.0625rem;
+    margin-bottom: 8px;
+    color: #353535;
+}
+
+.footer-pages-content-grp ul {
+    padding-left: 1.25rem;
+    list-style-type: disc;
+}
+
+.footer-pages-content-grp ul p strong {
+    color: #FF5722;
+}
+
+.footer-pages-content-grp ul li::marker {
+    color: #FF5722;
+}
+
+p a,
+ul li p a {
+    color: #FF5722;
+}
+.footer-pages-content-section p a {
+    display: inline;
+}
+/* Footer Pages CSS End*/
+
+/* AOS CSS Start */
+
+.scroll-anim{
+    overflow: hidden;
+}
